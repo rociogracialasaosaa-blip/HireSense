@@ -1,0 +1,5 @@
+{
+  "name": "HireSense",
+  "description": "An intelligent HR assistant application built with React and Gemini API for creating job vacancies, uploading resumes, and automatically evaluating candidates to rank them based on their suitability for a role.",
+  "requestFramePermissions": []
+}
